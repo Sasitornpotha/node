@@ -1,0 +1,11 @@
+{
+  "name": "wed-app09",
+  "version": "1.0.0",
+  "description": "Learning Wed Programming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "type": "module"
+}
